@@ -626,3 +626,158 @@
 * 150             flag: 0.0000
 * Mean IoU over 150 classes: 0.1326
 * Pixel-wise Accuracy: 67.30%
+
+* 138k CRF
+* ==== Summary IoU ====
+*   1             wall: 0.6200
+*   2         building: 0.7155
+*   3              sky: 0.9168
+*   4            floor: 0.6528
+*   5             tree: 0.6104
+*   6          ceiling: 0.7263
+*   7             road: 0.6793
+*   8              bed: 0.7249
+*   9       windowpane: 0.4666
+*  10            grass: 0.6087
+*  11          cabinet: 0.4125
+*  12         sidewalk: 0.4081
+*  13           person: 0.5732
+*  14            earth: 0.2827
+*  15             door: 0.2015
+*  16            table: 0.3031
+*  17         mountain: 0.4698
+*  18            plant: 0.3827
+*  19          curtain: 0.4968
+*  20            chair: 0.3328
+*  21              car: 0.6172
+*  22            water: 0.4732
+*  23         painting: 0.4977
+*  24             sofa: 0.4483
+*  25            shelf: 0.2168
+*  26            house: 0.2659
+*  27              sea: 0.3645
+*  28           mirror: 0.1101
+*  29              rug: 0.2900
+*  30            field: 0.1718
+*  31         armchair: 0.1878
+*  32             seat: 0.2228
+*  33            fence: 0.0094
+*  34             desk: 0.0197
+*  35             rock: 0.1071
+*  36         wardrobe: 0.0570
+*  37             lamp: 0.3246
+*  38          bathtub: 0.4023
+*  39          railing: 0.0000
+*  40          cushion: 0.2363
+*  41             base: 0.0000
+*  42              box: 0.0000
+*  43           column: 0.0000
+*  44        signboard: 0.1489
+*  45 chest of drawers: 0.2094
+*  46          counter: 0.0000
+*  47             sand: 0.0642
+*  48             sink: 0.3065
+*  49       skyscraper: 0.3767
+*  50        fireplace: 0.1877
+*  51     refrigerator: 0.0396
+*  52       grandstand: 0.0000
+*  53             path: 0.0000
+*  54           stairs: 0.0000
+*  55           runway: 0.0000
+*  56             case: 0.0000
+*  57       pool table: 0.6837
+*  58           pillow: 0.2136
+*  59      screen door: 0.0000
+*  60         stairway: 0.0724
+*  61            river: 0.0000
+*  62           bridge: 0.0000
+*  63         bookcase: 0.0664
+*  64            blind: 0.0000
+*  65     coffee table: 0.1004
+*  66           toilet: 0.5339
+*  67           flower: 0.1398
+*  68             book: 0.0649
+*  69             hill: 0.0000
+*  70            bench: 0.0183
+*  71       countertop: 0.0030
+*  72            stove: 0.2380
+*  73             palm: 0.0000
+*  74   kitchen island: 0.0000
+*  75         computer: 0.1800
+*  76     swivel chair: 0.0000
+*  77             boat: 0.0000
+*  78              bar: 0.0000
+*  79   arcade machine: 0.0000
+*  80            hovel: 0.0000
+*  81              bus: 0.1543
+*  82            towel: 0.0000
+*  83            light: 0.1136
+*  84            truck: 0.0011
+*  85            tower: 0.0000
+*  86       chandelier: 0.1944
+*  87           awning: 0.0000
+*  88      streetlight: 0.0000
+*  89            booth: 0.0000
+*  90       television: 0.1732
+*  91         airplane: 0.0000
+*  92       dirt track: 0.0000
+*  93          apparel: 0.0000
+*  94             pole: 0.0000
+*  95             land: 0.0000
+*  96        bannister: 0.0000
+*  97        escalator: 0.0000
+*  98          ottoman: 0.0001
+*  99           bottle: 0.0000
+* 100           buffet: 0.0000
+* 101           poster: 0.0000
+* 102            stage: 0.0000
+* 103              van: 0.0000
+* 104             ship: 0.0000
+* 105         fountain: 0.0000
+* 106    conveyer belt: 0.0000
+* 107           canopy: 0.0000
+* 108           washer: 0.0000
+* 109        plaything: 0.0000
+* 110    swimming pool: 0.0000
+* 111            stool: 0.0000
+* 112           barrel: 0.0000
+* 113           basket: 0.0000
+* 114        waterfall: 0.0000
+* 115             tent: 0.0000
+* 116              bag: 0.0000
+* 117         minibike: 0.0000
+* 118           cradle: 0.2243
+* 119             oven: 0.0000
+* 120             ball: 0.0000
+* 121             food: 0.0000
+* 122             step: 0.0000
+* 123             tank: 0.0000
+* 124       trade name: 0.0000
+* 125        microwave: 0.0002
+* 126              pot: 0.0000
+* 127           animal: 0.0000
+* 128          bicycle: 0.0000
+* 129             lake: 0.0000
+* 130       dishwasher: 0.0000
+* 131           screen: 0.0000
+* 132          blanket: 0.0000
+* 133        sculpture: 0.0000
+* 134             hood: 0.0000
+* 135           sconce: 0.0000
+* 136             vase: 0.0000
+* 137    traffic light: 0.0000
+* 138             tray: 0.0000
+* 139           ashcan: 0.0000
+* 140              fan: 0.0000
+* 141             pier: 0.0000
+* 142       crt screen: 0.0000
+* 143            plate: 0.0000
+* 144          monitor: 0.0000
+* 145   bulletin board: 0.0000
+* 146           shower: 0.0000
+* 147         radiator: 0.0000
+* 148            glass: 0.0000
+* 149            clock: 0.0000
+* 150             flag: 0.0000
+* Mean IoU over 150 classes: 0.1341
+* Pixel-wise Accuracy: 70.46%
